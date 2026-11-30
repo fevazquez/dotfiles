@@ -1,0 +1,7 @@
+#!/usr/bin/env zsh
+
+if command -v figlet >/dev/null && command -v fastfetch >/dev/null; then
+  pad="    "
+  figlet -f slant "$(scutil --get ComputerName)" | sed "s/^/${pad}/"
+  fastfetch --logo none --pipe false | sed "s/^/${pad}/"
+fi

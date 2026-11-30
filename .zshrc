@@ -71,7 +71,10 @@ alias c='clear'
 eval "$(fzf --zsh)"
 eval "$(zoxide init --cmd cd zsh)"
 
-export PATH="/opt/homebrew/opt/sqlite/bin:$PATH"
+# Display MOTD on login shells (skip for non-interactive scripts/scp)
+if [[ -o interactive ]] && [[ -x "$HOME/.config/zsh/motd" ]]; then
+  "$HOME/.config/zsh/motd"
+fi
 
 if [ "$TERM_PROGRAM" != "Apple_Terminal" ]; then
   eval "$(oh-my-posh init zsh --config $HOME/.config/ohmyposh/zen.toml)"

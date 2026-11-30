@@ -13,7 +13,7 @@ Personal shell, terminal multiplexer, and editor configurations managed with [GN
 
 ## Prerequisites
 
-1. Install **Git**, **GNU Stow**, **fzf**, **zoxide**, and **tmux** using appropriate package manager.
+1. Install **Git**, **GNU Stow**, **fzf**, **zoxide**, **figlet**, **fastfetch**, and **tmux** using appropriate package manager.
 2. Install catpuccin colors for `vim`. 
 ```
 git clone https://github.com/catppuccin/vim.git ~/.config/vim/pack/themes/start/catppuccin
