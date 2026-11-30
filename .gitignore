@@ -1,0 +1,10 @@
+# Vim undo, swap, and backup files
+*.un~
+*.swp
+*.swo
+*~
+
+# Vim plugins/autoload if installed inside .config/vim
+.config/vim/pack/
+.config/vim/plugged/
+.config/vim/autoload/

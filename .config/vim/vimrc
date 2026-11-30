@@ -1,0 +1,24 @@
+" --- General & Compatibility ---
+set encoding=utf-8            " Use UTF-8 encoding
+set hidden                    " Switch buffers without forcing a save first
+set mouse=a                   " Enable mouse support in all modes
+set undofile                  " Save undo history across sessions
+
+" --- Visuals & UI ---
+syntax on                     " Enable syntax highlighting
+set number                    " Show absolute line numbers
+set cursorline                " Highlight the current line
+set termguicolors
+colorscheme catppuccin_mocha
+
+" --- Indentation & Tabs ---
+set expandtab                 " Convert tabs to spaces
+set tabstop=4                 " Visual width of a tab character
+set shiftwidth=4              " Number of spaces used for auto-indent
+set smartindent               " Auto-indent new lines smartly
+
+" --- Search ---
+set ignorecase                " Case-insensitive search by default
+set smartcase                 " Case-sensitive if search includes uppercase letters
+set incsearch                 " Show matches dynamically while typing
+set hlsearch                  " Highlight all search matches
