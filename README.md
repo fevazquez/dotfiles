@@ -1,5 +1,9 @@
 # Dotfiles
 
+<div align="center">
+  <img src="./assets/logo.svg" alt="dotfiles logo" width="640" />
+</div>
+
 Personal shell, terminal multiplexer, and editor configurations managed with [GNU Stow](https://www.gnu.org/software/stow/).
 
 ## Contents
